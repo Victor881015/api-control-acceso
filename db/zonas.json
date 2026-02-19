@@ -1,0 +1,18 @@
+[
+  {
+    "id": "43cbbd13-3148-4a34-a9bc-3174d0f4d741",
+    "nombre": "Sala de Servidores",
+    "descripcion": "Zona de acceso restringido a servidores principales",
+    "nivelAcceso": 3,
+    "activa": true,
+    "fechaCreacion": "2026-02-19T18:55:13.376Z"
+  },
+  {
+    "id": "fe693bdb-48a6-4361-9299-0b2536ad9c55",
+    "nombre": "Laboratorio",
+    "descripcion": "Zona de acceso restringido",
+    "nivelAcceso": 4,
+    "activa": true,
+    "fechaCreacion": "2026-02-19T21:56:15.628Z"
+  }
+]

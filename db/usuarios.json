@@ -1,0 +1,11 @@
+[
+  {
+    "id": "9a93fc14-24af-4794-8952-2c14a2289c83",
+    "nombre": "Victor Henao",
+    "email": "victor@empresa.com",
+    "contrasena": "$2b$10$EIc75ylS9/GMxrABM5Zp/ex/62ebnkR.2AIQeXNVhKaBu2jhprLHW",
+    "rol": "admin",
+    "fechaRegistro": "2026-02-19T18:28:13.002Z",
+    "activo": true
+  }
+]

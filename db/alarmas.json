@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2c4b9f2c-4511-4e5f-851e-f0bae576e954",
+    "tipo": "intrusion",
+    "descripcion": "Persona no autorizada detectada en sala de servidores",
+    "zonaId": "f8c6bee6-93db-4313-b107-83de7ea516c4",
+    "zonaNombre": "Sala de Servidores",
+    "estado": "atendida",
+    "prioridad": "alta",
+    "reportadoPor": "Victor Henao",
+    "usuarioId": "9a93fc14-24af-4794-8952-2c14a2289c83",
+    "fechaRegistro": "2026-02-19T22:06:36.441Z",
+    "fechaAtencion": "2026-02-19T22:07:56.387Z",
+    "atendidoPor": "Victor Henao",
+    "observaciones": "Se verificó el área y se identificó al personal no autorizado"
+  }
+]
